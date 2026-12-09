@@ -158,12 +158,11 @@ Enter the requested vehicle information and submit the form to obtain an estimat
 
 ## 👨‍💻 Author
 
-**Yash Chaudhari**  
-Aspiring Data Scientist & Data Analyst
+**Darpan Dhande**  
+Aspiring Data Analyst | B.Tech in AI & Data Science | Python | SQL | Microsoft Excel | Tableau | Data Analytics.
 
-- **GitHub:** [yashchaudhari372-lab](https://github.com/yashchaudhari372-lab)
-- **LinkedIn:** [yashchaudhari08](https://www.linkedin.com/in/yashchaudhari08/)
-
+- **GitHub:** [darpandhande-ai](https://github.com/darpandhande-ai)
+- **LinkedIn:** [darpandhande](https://www.linkedin.com/in/darpan-dhande-9669bb256/)
 ---
 
 <div align="center">
